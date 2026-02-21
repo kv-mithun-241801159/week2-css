@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sports Tournament Animation</title>
+
+<style>
+body{
+ font-family: Arial;
+ background:#f2f2f2;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ height:100vh;
+}
+
+.card{
+ width:500px;
+ padding:25px;
+ background:white;
+ border-radius:12px;
+ box-shadow:0 0 15px rgba(0,0,0,0.2);
+ animation:slideIn 2s ease;
+}
+
+h2{
+ text-align:center;
+ color:darkgreen;
+ animation:glowText 2s infinite alternate;
+}
+
+table{
+ width:100%;
+ margin-top:15px;
+ border-collapse:collapse;
+}
+
+td{
+ padding:10px;
+ border:1px solid #ccc;
+}
+
+.label{
+ font-weight:bold;
+ background:#dff0d8;
+ width:45%;
+}
+
+@keyframes slideIn{
+ from{
+  transform:translateY(-60px);
+  opacity:0;
+ }
+ to{
+  transform:translateY(0);
+  opacity:1;
+ }
+}
+
+@keyframes glowText{
+ from{
+  color:darkgreen;
+  text-shadow:0 0 5px lightgreen;
+ }
+ to{
+  color:orange;
+  text-shadow:0 0 10px gold;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Sports Tournament Record</h2>
+
+<table>
+<tr><td class="label">Tournament</td><td>Cricket League</td></tr>
+<tr><td class="label">Team</td><td>AIDS Strikers</td></tr>
+<tr><td class="label">Captain</td><td>KV Mithun</td></tr>
+<tr><td class="label">Match Date</td><td>25 March</td></tr>
+<tr><td class="label">Venue</td><td>College Ground</td></tr>
+<tr><td class="label">Contact</td><td>9876543210</td></tr>
+</table>
+
+</div>
+
+</body>
+</html>
